@@ -1,121 +1,267 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./styles/styles.css">
-    <script src="https://kit.fontawesome.com/b55798cfe6.js" crossorigin="anonymous"></script>
-
-    <title>Periódico - Andrés</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Página 3: la formación académica, los proyectos y la experiencia profesional de Andrés Sánchez, ingeniero de software.">
+  <meta name="theme-color" content="#e2dfd5">
+  <script>document.documentElement.classList.add("js");try{if(sessionStorage.getItem("prensa"))document.documentElement.classList.add("pressed");}catch(e){}</script>
+  <link rel="preload" href="./fonts/web/unifrakturmaguntia-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./fonts/web/league-gothic-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./styles/styles.css">
+  <title>Académico - Periódico de Andrés Sánchez</title>
 </head>
-<body>
-    <div class="container">
-        <div class="header">
-            <small>◈ Edición Especial ◈</small>
-            <h1>Académico</h1>
-            <small>Mayo 2025</small>
+<body class="press">
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <div class="slimhead" inert>
+    <div class="slimhead__inner">
+      <a class="slimhead__name" href="./index.html">Andrés Sánchez</a>
+      <nav class="sections" aria-label="Secciones (barra fija)">
+        <ul>
+          <li><a href="./index.html">Portada</a></li>
+          <li><a href="./Informacion_personal.html">Personal</a></li>
+          <li><a href="./academico.html" aria-current="page">Académico</a></li>
+          <li><a href="./expectativas.html">Expectativas</a></li>
+        </ul>
+      </nav>
     </div>
-    <div class="section">
-        <div class="title">Resumen académico</div>
-        <div class="text-image-container">
-            <p>
-                Inició su camino académico en el colegio I.E. Carlos Vieco Ortiz en
-                San Javier en el año 2010, donde culminó con éxito su bachillerato académico en 2020.
-                Posteriormente, dio el siguiente gran paso al comenzar sus estudios superiores en
-                la I.U. Pascual Bravo. En 2025, celebrará 5 años de dedicación y crecimiento en 
-                la universidad, donde actualmente cursa su noveno semestre en Ingeniería 
-                de Software.
-            </p>
-            <img src="./images/IMG_20250514_175626.jpg" alt="Imagen resumen académico" />
-        </div>
-        </div> 
-
-        <div class="section flex">
-            <div class="half bordered" id="first-information">
-            <div class="title">Su trayectoria</div>
-            <p>A lo largo de su proceso académico en la I.U. Pascual Bravo, Andrés ha consolidado conocimientos 
-                sólidos en áreas clave como la ciencia y el análisis de datos. Ha trabajado con herramientas como 
-                Jupyter Notebook para el procesamiento de datos y Looker Studio para su visualización, apoyándose 
-                en librerías fundamentales de Python como Matplotlib, NumPy y Scikit-learn. Además, ha profundizado
-                en el desarrollo y diseño web, la creación de modelos de Machine Learning y el desarrollo de aplicaciones 
-                utilizando Python, demostrando así una formación integral y orientada a la tecnología actual.
-            </p>
-        </div>
-        <div class="half">
-            <div class="title">Proyectos destacados</div>
-
-            <div class="accordion">
-                <button class="accordion-btn">  Interfaz de funciones implementada en Python
-                </button>
-                <div class="accordion-content">
-                    <ul>
-                    <li>Desarrollada en lenguaje Python.</li>
-                    <li>Utiliza librerías específicas para el análisis de funciones.</li>
-                    <li>Permite encontrar intersecciones entre diferentes tipos de funciones.</li>
-                    <li>Emplea metodologías de resolución de ecuaciones lineales.</li>
-                    </ul>
-                </div>
-            </div>
-    
-            <div class="accordion">
-                <button class="accordion-btn">  Sistema de detección de anomalías en datos de ventas
-                </button>
-                <div class="accordion-content">
-                    <ul>
-                        <li>Diseñado para identificar anomalías en registros de ventas.</li>
-                        <li>Implementado utilizando el algoritmo Isolation Forest.</li>
-                        <li>Incluye corrección de errores de codificación en los datos.</li>
-                        <li>Diseño y desarrollo de sitios web</li>
-                        <li>Garantiza la calidad y consistencia de los datos para un análisis confiable.</li>
-                    </ul>
-                </div>
-
-                
-                </div>
-                <div class="accordion">
-                    <button class="accordion-btn">    Sistema de evaluación de potencial de mercado:
-
-                </button>
-                    <div class="accordion-content">
-                        <ul>
-                            <li>Desarrollado en Python utilizando PyQt5 para la interfaz gráfica.</li>
-                            <li>Incorpora Matplotlib y Seaborn para la visualización de datos.</li>
-                            <li>Automatiza el análisis de datos ponderados.</li>
-                            <li>Diseño y desarrollo de sitios web</li>
-                            <li>Basado en métricas socioeconómicas para una evaluación integral.</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="accordion">
-                    <button class="accordion-btn"> Tienda de Música
-
-                    </button>
-                    <div class="accordion-content">
-                    <ul>
-                        <li>Desarrollada utilizando HTML, CSS y JavaScript.</li>
-                        <li>Permite a los usuarios revisar un catálogo de productos musicales.</li>
-                        <li>Los usuarios pueden crear una cuenta para acceder a funcionalidades adicionales.</li>
-                        <li>Incluye funcionalidades como agregar productos al carrito y realizar pagos simulados.</li>
-                        <li>Interfaz atractiva y fácil de navegar, utilizando técnicas de diseño responsivo.</li>
-                    </ul>
-                    </div>
-                </div>  
-        </div>
-  
-        <div class="section repository-section">
-        <div class="title">Repositorio</div>
-            <div class="repository-icon">
-                <a href="https://github.com/FelipeSaCh" target="_blank" rel="noopener noreferrer" aria-label="Perfil de GitHub de FelipeSaCh">
-                    <i class="fa-brands fa-github fa-2x"></i>
-                  </a>         
-            </div>
-        </div>
-    
-    <div class="section footer">
-        <a href="./index.html" class="glow-text">Anterior página</a>
-    </div>
-  
   </div>
-    <script src="./js/scripts.js"></script>
+
+  <div class="page">
+    <header class="masthead">
+      <div class="masthead__top">
+        <p class="ear"><strong>Página 3</strong>Académico</p>
+        <p class="nameplate"><a href="./index.html">Andrés Sánchez</a></p>
+        <p class="ear ear--right"><strong>Edición especial</strong>Medellín, Colombia</p>
+      </div>
+      <div class="masthead__rule"></div>
+      <p class="dateline">
+        <span>Medellín, diciembre de 2026</span>
+        <span>Sección Académico y Profesional</span>
+        <span>Primera edición: mayo de 2025</span>
+      </p>
+      <nav class="sections" aria-label="Secciones">
+        <ul>
+          <li><a href="./index.html">Portada <small>Pág. 1</small></a></li>
+          <li><a href="./Informacion_personal.html">Personal <small>Pág. 2</small></a></li>
+          <li><a href="./academico.html" aria-current="page">Académico <small>Pág. 3</small></a></li>
+          <li><a href="./expectativas.html">Expectativas <small>Pág. 4</small></a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="contenido">
+      <section class="band grid" aria-labelledby="resumen">
+        <article class="span-7 lead">
+          <h1 class="headline headline--xl" id="resumen">
+            <span class="line" style="--i:0">De San Javier</span>
+            <span class="line" style="--i:1">a la ingeniería</span>
+          </h1>
+          <p class="deck">Resumen académico: once años de colegio, cinco de universidad y un trabajo de grado sobre automatización en SAP para Postobón.</p>
+          <div class="body columns-2">
+            <p class="dropcap">Inició su camino académico en 2010 en la I.E. Carlos Vieco Ortiz, en San Javier, donde culminó con éxito su bachillerato académico en 2020.</p>
+            <p>En 2021 dio el siguiente gran paso: comenzó Ingeniería de Software en la I.U. Pascual Bravo, carrera que cursó hasta 2026. Su trabajo de grado fue la automatización de inventarios en SAP con VBA para Postobón S.A. Habla inglés en nivel B2 (intermedio alto y técnico).</p>
+          </div>
+        </article>
+
+        <aside class="span-5 ruled-left">
+          <figure class="photo">
+            <div class="plate ratio-4x3">
+              <img class="plate__color" src="./images/grado-companeros.jpg" alt="Andrés y sus compañeros, con toga y birrete, celebran el día del grado." width="592" height="489">
+              <div class="plate__print" aria-hidden="true"><img src="./images/print/grado-companeros.png" alt=""></div>
+            </div>
+            <figcaption><span><b>Día de grado.</b> Andrés celebra con sus compañeros de promoción.</span></figcaption>
+          </figure>
+        </aside>
+      </section>
+
+      <section class="band grid" aria-labelledby="trayectoria">
+        <article class="span-5">
+          <h2 class="headline headline--m" id="trayectoria">Su trayectoria</h2>
+          <div class="body">
+            <p>A lo largo de su proceso académico en la I.U. Pascual Bravo, Andrés consolidó conocimientos sólidos en áreas clave como la ciencia y el análisis de datos. Trabajó con herramientas como Jupyter Notebook para el procesamiento de datos y Looker Studio para su visualización, apoyándose en librerías fundamentales de Python como Matplotlib, NumPy y Scikit-learn.</p>
+            <p>Además, profundizó en el desarrollo y diseño web, la creación de modelos de machine learning y el desarrollo de aplicaciones con Python, lo que demuestra una formación integral y orientada a la tecnología actual.</p>
+          </div>
+        </article>
+
+        <div class="span-7 ruled-left">
+          <h2 class="headline headline--m" id="proyectos">Proyectos destacados</h2>
+          <p class="deck" style="margin-top: 0.4rem">Clasificados de la universidad. Abra cada aviso para ver los detalles.</p>
+          <div class="classifieds">
+            <article class="ad">
+              <h3>
+                <button class="ad__toggle" type="button" aria-expanded="false" aria-controls="ad-1">
+                  <span><span class="ad__title">Interfaz de funciones</span><span class="ad__kind">Python · Matemáticas</span></span>
+                  <span class="ad__sign" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="ad__panel" id="ad-1"><div>
+                <ul>
+                  <li>Desarrollada en lenguaje Python.</li>
+                  <li>Utiliza librerías específicas para el análisis de funciones.</li>
+                  <li>Permite encontrar intersecciones entre diferentes tipos de funciones.</li>
+                  <li>Emplea metodologías de resolución de ecuaciones lineales.</li>
+                </ul>
+              </div></div>
+            </article>
+            <article class="ad">
+              <h3>
+                <button class="ad__toggle" type="button" aria-expanded="false" aria-controls="ad-2">
+                  <span><span class="ad__title">Detección de anomalías en ventas</span><span class="ad__kind">Machine learning · Datos</span></span>
+                  <span class="ad__sign" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="ad__panel" id="ad-2"><div>
+                <ul>
+                  <li>Diseñado para identificar anomalías en registros de ventas.</li>
+                  <li>Implementado con el algoritmo Isolation Forest.</li>
+                  <li>Incluye corrección de errores de codificación en los datos.</li>
+                  <li>Garantiza la calidad y consistencia de los datos para un análisis confiable.</li>
+                </ul>
+              </div></div>
+            </article>
+            <article class="ad">
+              <h3>
+                <button class="ad__toggle" type="button" aria-expanded="false" aria-controls="ad-3">
+                  <span><span class="ad__title">Potencial de mercado</span><span class="ad__kind">PyQt5 · Visualización</span></span>
+                  <span class="ad__sign" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="ad__panel" id="ad-3"><div>
+                <ul>
+                  <li>Desarrollado en Python con PyQt5 para la interfaz gráfica.</li>
+                  <li>Incorpora Matplotlib y Seaborn para la visualización de datos.</li>
+                  <li>Automatiza el análisis de datos ponderados.</li>
+                  <li>Basado en métricas socioeconómicas para una evaluación integral.</li>
+                </ul>
+              </div></div>
+            </article>
+            <article class="ad">
+              <h3>
+                <button class="ad__toggle" type="button" aria-expanded="false" aria-controls="ad-4">
+                  <span><span class="ad__title">Tienda de música</span><span class="ad__kind">HTML · CSS · JavaScript</span></span>
+                  <span class="ad__sign" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="ad__panel" id="ad-4"><div>
+                <ul>
+                  <li>Desarrollada con HTML, CSS y JavaScript.</li>
+                  <li>Permite a los usuarios revisar un catálogo de productos musicales.</li>
+                  <li>Los usuarios pueden crear una cuenta para acceder a funcionalidades adicionales.</li>
+                  <li>Incluye funciones como agregar productos al carrito y realizar pagos simulados.</li>
+                  <li>Interfaz atractiva y fácil de navegar, con diseño responsivo.</li>
+                </ul>
+              </div></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="band band--double" aria-labelledby="profesional">
+        <h2 class="section-flag">Vida profesional</h2>
+        <div class="grid">
+          <div class="span-7">
+            <h3 class="headline headline--l" id="profesional">Del aula a la industria: automatizar lo que antes tomaba días</h3>
+            <p class="deck">Más de un año de experiencia en producción, entre una planta de bebidas y una firma de asesoría contable.</p>
+
+            <article class="job">
+              <h4 class="headline headline--s">Asesorías Contables y Tributarias Florida Nueva S.A.S.</h4>
+              <p class="job__meta"><em>Desarrollador de software</em><span>Feb. 2026 – actualidad</span></p>
+              <div class="body">
+                <p class="dropcap">Creó Balance, una aplicación de escritorio en Python (PySide6) con 130 pruebas que liquida nómina, prestaciones y seguridad social. Automatizó las conciliaciones bancarias y de cuentas por pagar, y la generación del archivo plano contable.</p>
+                <p>Desarrolló Auditor, una aplicación que concilia las facturas electrónicas de la DIAN con la contabilidad y marca alertas de retención en la fuente, reteIVA e IVA en el mismo libro de Excel. Implementó un modo multiusuario en red, con roles, contraseñas protegidas con hash PBKDF2 y un bloqueo contra ediciones simultáneas del mismo periodo, además de un instalador que se actualiza solo. También entrenó un modelo Random Forest que anticipa los picos de trabajo e integró la API de Claude para apoyar las auditorías.</p>
+              </div>
+            </article>
+
+            <article class="job">
+              <h4 class="headline headline--s">Gaseosas Lux – Postobón S.A.</h4>
+              <p class="job__meta"><em>Practicante de Desarrollo y Automatización (Mantenimiento)</em><span>Ago. 2025 – feb. 2026</span></p>
+              <div class="body">
+                <p>Automatizó con VBA, VBScript y SAP Scripting la consulta de stock de 593 materiales de proveedores externos (transacción MMBE). Normalizó los códigos de Tetra Pak y automatizó el informe de stock por planta.</p>
+                <p>Desarrolló scripts en VBA y Excel conectados a SAP que envían por correo, sin intervención manual, el seguimiento de solicitudes de pedido a planeadores, gerencia de mantenimiento y compradores. Automatizó los indicadores de cumplimiento del área de mantenimiento (CAM) y los presentó en tableros de BI para la gerencia.</p>
+              </div>
+            </article>
+          </div>
+
+          <aside class="span-5 ruled-left" aria-labelledby="cotizaciones">
+            <div class="quotes ink-blue">
+              <div class="quotes__head">
+                <h4 class="headline headline--m" id="cotizaciones">Cotizaciones del tiempo</h4>
+                <p>Horas de trabajo, antes y después</p>
+              </div>
+              <table>
+                <caption>Tiempo que tomaba cada tarea antes y después de automatizarla</caption>
+                <thead>
+                  <tr><th scope="col">Tarea</th><th scope="col">Antes</th><th scope="col">Ahora</th><th scope="col">Var.</th></tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Cierre mensual por empresa<small>Balance · Florida Nueva</small></th>
+                    <td><span class="num before">10 h</span></td>
+                    <td><span class="num">5 h</span></td>
+                    <td><span class="delta"><svg viewBox="0 0 10 10" aria-hidden="true" fill="currentColor"><path d="M5 9L0.5 1.5h9z"/></svg>50 %</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Conciliación bancaria<small>Florida Nueva</small></th>
+                    <td><span class="num before">3 h</span></td>
+                    <td><span class="num">45 min</span></td>
+                    <td><span class="delta"><svg viewBox="0 0 10 10" aria-hidden="true" fill="currentColor"><path d="M5 9L0.5 1.5h9z"/></svg>75 %</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Verificación de stock, 593 materiales<small>SAP · Postobón</small></th>
+                    <td><span class="num before">16 h</span></td>
+                    <td><span class="num">4 h</span></td>
+                    <td><span class="delta"><svg viewBox="0 0 10 10" aria-hidden="true" fill="currentColor"><path d="M5 9L0.5 1.5h9z"/></svg>75 %</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Normalización de códigos Tetra Pak<small>Postobón</small></th>
+                    <td><span class="num before">2 h</span></td>
+                    <td><span class="num">10 s</span></td>
+                    <td><span class="delta"><svg viewBox="0 0 10 10" aria-hidden="true" fill="currentColor"><path d="M5 9L0.5 1.5h9z"/></svg>99 %</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Informe de stock por planta<small>Postobón</small></th>
+                    <td><span class="num before">6–8 h</span></td>
+                    <td><span class="num">2 min</span></td>
+                    <td><span class="delta"><svg viewBox="0 0 10 10" aria-hidden="true" fill="currentColor"><path d="M5 9L0.5 1.5h9z"/></svg>99 %</span></td>
+                  </tr>
+                </tbody>
+                <tfoot>
+                  <tr><td colspan="4">Tiempos tomados de la hoja de vida de Andrés. Var.: reducción calculada a partir de ellos.</td></tr>
+                </tfoot>
+              </table>
+            </div>
+
+            <div class="boxed" style="margin-top: 1.5rem">
+              <h4 class="headline headline--s" style="margin-bottom: 0.9rem">Directorio de habilidades</h4>
+              <dl class="directory">
+                <div><dt>Lenguajes</dt><dd>Python, SQL, JavaScript, VBA, VBScript.</dd></div>
+                <div><dt>Desarrollo y datos</dt><dd>PySide6 (Qt), pandas, openpyxl, ReportLab, pdfplumber, Scikit-Learn, pruebas unitarias (unittest), Git y GitHub, Nuitka, Inno Setup.</dd></div>
+                <div><dt>Automatización, ERP e IA</dt><dd>SAP ERP, SAP Scripting, Glide Apps, Power Apps, API de Claude, ingeniería de prompts, tableros de BI.</dd></div>
+                <div><dt>Idiomas</dt><dd>Inglés B2, intermedio alto y técnico.</dd></div>
+              </dl>
+            </div>
+
+            <a class="repo" href="https://github.com/FelipeSaCh" target="_blank" rel="noopener noreferrer" style="margin-top: 1.5rem">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+              <span><b>Repositorio en GitHub</b><span>github.com/FelipeSaCh · se abre en otra pestaña</span></span>
+            </a>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="colophon">
+      <div class="colophon__inner">
+        <span class="colophon__name">Andrés Sánchez</span>
+        <nav class="pager" aria-label="Pasar página">
+          <a href="./Informacion_personal.html"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 12H5M11 6l-6 6 6 6"/></svg> Pág. 2: Personal</a>
+          <a href="./expectativas.html">Pág. 4: Expectativas <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        </nav>
+      </div>
+    </footer>
+  </div>
+  <script src="./js/scripts.js"></script>
 </body>
 </html>

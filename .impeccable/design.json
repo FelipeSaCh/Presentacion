@@ -1,0 +1,362 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-23T15:00:21.790189+00:00",
+  "title": "Design System: Periódico personal — Andrés Sánchez",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Newsprint",
+        "canonical": "#e2dfd5",
+        "tonalRamp": [
+          "#2a2924",
+          "#45433b",
+          "#625f54",
+          "#858173",
+          "#a9a597",
+          "#c7c3b5",
+          "#d4d0c3",
+          "#efede6"
+        ]
+      },
+      "paper-deep": {
+        "role": "neutral",
+        "displayName": "Newsprint Deep",
+        "canonical": "#d4d0c3",
+        "tonalRamp": [
+          "#2a2924",
+          "#45433b",
+          "#625f54",
+          "#858173",
+          "#a9a597",
+          "#c7c3b5",
+          "#d4d0c3",
+          "#efede6"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Carbon Ink",
+        "canonical": "#1a1714",
+        "tonalRamp": [
+          "#1a1714",
+          "#2b2722",
+          "#3d3831",
+          "#5c554a",
+          "#7d7567",
+          "#a29a8b",
+          "#c8c1b3",
+          "#ece8df"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Ink Soft",
+        "canonical": "#3d3831",
+        "tonalRamp": [
+          "#1a1714",
+          "#2b2722",
+          "#3d3831",
+          "#5c554a",
+          "#7d7567",
+          "#a29a8b",
+          "#c8c1b3",
+          "#ece8df"
+        ]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Ink Muted",
+        "canonical": "#5c554a",
+        "tonalRamp": [
+          "#1a1714",
+          "#2b2722",
+          "#3d3831",
+          "#5c554a",
+          "#7d7567",
+          "#a29a8b",
+          "#c8c1b3",
+          "#ece8df"
+        ]
+      },
+      "press-blue": {
+        "role": "primary",
+        "displayName": "Press Blue",
+        "canonical": "#1c3c6b",
+        "tonalRamp": [
+          "#0f1f38",
+          "#142c50",
+          "#1c3c6b",
+          "#2f5288",
+          "#5273a3",
+          "#8099c0",
+          "#b3c3dc",
+          "#e3e9f2"
+        ]
+      },
+      "on-blue": {
+        "role": "neutral",
+        "displayName": "Reversed Newsprint",
+        "canonical": "#ebe6d8",
+        "tonalRamp": [
+          "#2a2924",
+          "#45433b",
+          "#625f54",
+          "#858173",
+          "#a9a597",
+          "#c7c3b5",
+          "#d4d0c3",
+          "#efede6"
+        ]
+      },
+      "on-blue-soft": {
+        "role": "neutral",
+        "displayName": "Reversed Soft",
+        "canonical": "#c3cbd8",
+        "tonalRamp": [
+          "#0f1f38",
+          "#142c50",
+          "#1c3c6b",
+          "#2f5288",
+          "#5273a3",
+          "#8099c0",
+          "#b3c3dc",
+          "#e3e9f2"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "nameplate": {
+        "displayName": "Nameplate",
+        "purpose": "Blackletter masthead name only."
+      },
+      "section-flag": {
+        "displayName": "Section Flag",
+        "purpose": "Blackletter section titles between twin hairlines."
+      },
+      "headline-xl": {
+        "displayName": "Headline XL",
+        "purpose": "Lead story of each page."
+      },
+      "headline-l": {
+        "displayName": "Headline L",
+        "purpose": "Second story."
+      },
+      "headline-m": {
+        "displayName": "Headline M",
+        "purpose": "Standard article and band headlines."
+      },
+      "headline-s": {
+        "displayName": "Headline S",
+        "purpose": "Briefs and small units."
+      },
+      "section-label": {
+        "displayName": "Section Label",
+        "purpose": "Condensed caps labels: section bar, ears, table heads, ad titles, pager."
+      },
+      "deck": {
+        "displayName": "Deck",
+        "purpose": "Italic standfirst under a headline."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Article text with old-style figures."
+      },
+      "byline": {
+        "displayName": "Byline",
+        "purpose": "Tracked uppercase author line between hairlines."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Photo captions ruled below."
+      }
+    },
+    "shadows": [
+      {
+        "name": "slimhead",
+        "value": "0 6px 18px -10px rgba(26, 23, 20, 0.45)",
+        "purpose": "Fixed slim masthead after scroll; the only shadow."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Every transition and keyframe."
+      },
+      {
+        "name": "ink-roll",
+        "value": "1.1s ease-out 0.1s, clip-path inset left-to-right + blur 3px to 0",
+        "purpose": "Nameplate press-run on load."
+      },
+      {
+        "name": "rule-draw",
+        "value": "0.9s ease-out 0.35s, scaleX 0 to 1 from centre",
+        "purpose": "Masthead rule on load."
+      },
+      {
+        "name": "settle",
+        "value": "0.8s ease-out 0.55s, opacity + translateY(-0.4rem)",
+        "purpose": "Ears, dateline, section bar on load."
+      },
+      {
+        "name": "set-type",
+        "value": "0.9s ease-out, delay 0.7s + i*0.09s",
+        "purpose": "Lead headline lines settling."
+      },
+      {
+        "name": "plate-reveal",
+        "value": "--reveal 0.6-0.9s ease-out; 9rem on hover, 160% developed",
+        "purpose": "Halftone to colour photo reveal."
+      },
+      {
+        "name": "unfold",
+        "value": "0.9s ease-out, clip-path inset top to bottom",
+        "purpose": "Video supplement opening."
+      },
+      {
+        "name": "ad-panel",
+        "value": "grid-template-rows 0fr to 1fr, 0.55s ease-out",
+        "purpose": "Classified ad expansion."
+      },
+      {
+        "name": "section-underline",
+        "value": "scaleX 0 to 1, 0.45s ease-out",
+        "purpose": "Section bar hover and current page."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet",
+        "value": "960px"
+      },
+      {
+        "name": "mobile",
+        "value": "720px"
+      },
+      {
+        "name": "narrow",
+        "value": "420px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Section Bar Link",
+      "kind": "nav",
+      "refersTo": "section-link",
+      "description": "Condensed caps section link with italic page number; centre-drawn underline on hover and current page.",
+      "html": "<nav class=\"ds-sections\"><a href=\"#\">Portada <small>Pág. 1</small></a><a href=\"#\" aria-current=\"page\">Personal <small>Pág. 2</small></a><a href=\"#\">Académico <small>Pág. 3</small></a></nav>",
+      "css": ".ds-sections{display:flex;border-bottom:3px solid #1a1714;background:#e2dfd5;color:#1a1714}.ds-sections a{position:relative;display:flex;align-items:baseline;gap:.45rem;padding:.5rem 1.25rem;font-family:'League Gothic','Arial Narrow',sans-serif;font-size:1.375rem;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:inherit;line-height:1.1}.ds-sections a+a{border-left:1px solid #1a1714}.ds-sections small{font-family:'Libre Caslon Text',Georgia,serif;font-size:.75rem;font-style:italic;letter-spacing:0;text-transform:none;color:#5c554a}.ds-sections a::after{content:'';position:absolute;left:18%;right:18%;bottom:.3rem;height:2px;background:currentColor;transform:scaleX(0);transition:transform .45s cubic-bezier(.16,1,.3,1)}.ds-sections a:hover::after,.ds-sections a[aria-current=page]::after{transform:scaleX(1)}.ds-sections a[aria-current=page],.ds-sections a[aria-current=page] small{color:#1c3c6b}.ds-sections a:focus-visible{outline:2px solid #1c3c6b;outline-offset:3px}.ds-sections a:active{color:#3d3831}"
+    },
+    {
+      "name": "Index Box",
+      "kind": "card",
+      "refersTo": "blue-band",
+      "description": "Front-page blue band listing the other pages; the primary navigation into the edition.",
+      "html": "<div class=\"ds-band\"><div class=\"ds-index\"><p class=\"ds-index-title\">En esta edición</p><a href=\"#\"><span class=\"ds-index-page\">2</span><span class=\"ds-index-section\">Personal</span><span class=\"ds-index-teaser\">Familia, música y el video.</span></a></div></div>",
+      "css": ".ds-band{background:#1c3c6b;color:#ebe6d8;padding:6px;background-image:radial-gradient(circle,rgba(255,255,255,.05) 1px,transparent 1.4px);background-size:5px 5px}.ds-index{padding:1.25rem;border:3px double #ebe6d8}.ds-index-title{margin:0 0 1rem;font-family:UnifrakturMaguntia,serif;font-size:2rem;text-align:center}.ds-index a{display:grid;grid-template-columns:auto 1fr;column-gap:.9rem;padding:.9rem 0;color:#ebe6d8;text-decoration:none;border-top:1px solid rgba(195,203,216,.45)}.ds-index-page{grid-row:span 2;font-family:'League Gothic',sans-serif;font-size:2.75rem;line-height:.85;font-variant-numeric:lining-nums}.ds-index-section{font-family:'League Gothic',sans-serif;font-size:1.5rem;letter-spacing:.05em;text-transform:uppercase;line-height:1}.ds-index-teaser{font-family:'Libre Caslon Text',Georgia,serif;font-style:italic;font-size:.9375rem;color:#c3cbd8;transition:color .3s}.ds-index a:hover .ds-index-section,.ds-index a:focus-visible .ds-index-section{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.12em}.ds-index a:hover .ds-index-teaser{color:#ebe6d8}.ds-index a:focus-visible{outline:2px solid #ebe6d8;outline-offset:3px}.ds-index a:active .ds-index-section{color:#c3cbd8}"
+    },
+    {
+      "name": "Halftone Plate",
+      "kind": "custom",
+      "refersTo": "plate",
+      "description": "Signature photo: blue halftone print over the colour original, developed by a circular reveal under the pointer.",
+      "html": "<figure class=\"ds-photo\"><div class=\"ds-plate\" tabindex=\"0\"><div class=\"ds-plate-color\"></div><div class=\"ds-plate-print\"></div></div><figcaption><b>La tuba</b> Pase el cursor para revelar el color.</figcaption></figure>",
+      "css": "@property --reveal{syntax:'<length>';inherits:false;initial-value:0px}.ds-photo{margin:0;color:#3d3831;font-family:'Libre Caslon Text',Georgia,serif}.ds-plate{position:relative;aspect-ratio:16/9;overflow:hidden;border:1px solid #1a1714;background:#d4d0c3;isolation:isolate}.ds-plate-color{position:absolute;inset:0;background:linear-gradient(135deg,#b07a4a,#3b5f8a)}.ds-plate-print{position:absolute;inset:0;background:#e2dfd5 radial-gradient(circle,#1c3c6b 1.2px,transparent 1.6px) 0 0/5px 5px;-webkit-mask-image:radial-gradient(circle at 50% 50%,transparent var(--reveal),#000 calc(var(--reveal) + 1.5px));mask-image:radial-gradient(circle at 50% 50%,transparent var(--reveal),#000 calc(var(--reveal) + 1.5px));transition:--reveal .9s cubic-bezier(.16,1,.3,1)}.ds-plate:hover .ds-plate-print{--reveal:9rem;transition-duration:.6s}.ds-plate:focus-visible{outline:2px solid #1c3c6b;outline-offset:3px}.ds-plate:focus-visible .ds-plate-print,.ds-plate:active .ds-plate-print{--reveal:160%}.ds-photo figcaption{margin-top:.45rem;padding-bottom:.45rem;border-bottom:1px solid #1a1714;font-size:.875rem;line-height:1.4}.ds-photo b{font-family:'League Gothic',sans-serif;font-weight:400;font-size:1.0625rem;letter-spacing:.04em;text-transform:uppercase;color:#1a1714}"
+    },
+    {
+      "name": "Plate Cue",
+      "kind": "button",
+      "refersTo": "plate-cue",
+      "description": "Paper chip on a photo that opens the video supplement; inverts to ink on hover and focus.",
+      "html": "<button class=\"ds-cue\" type=\"button\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"currentColor\"><path d=\"M7 4.5v15l12.5-7.5z\"/></svg>Ver video</button>",
+      "css": ".ds-cue{display:inline-flex;align-items:center;gap:.45rem;padding:.35rem .75rem .3rem;background:#e2dfd5;color:#1a1714;border:1px solid #1a1714;font-family:'League Gothic','Arial Narrow',sans-serif;font-size:1.125rem;letter-spacing:.06em;text-transform:uppercase;line-height:1;cursor:pointer;transition:background .3s,color .3s}.ds-cue svg{width:.85em;height:.85em}.ds-cue:hover,.ds-cue:focus-visible{background:#1a1714;color:#e2dfd5}.ds-cue:focus-visible{outline:2px solid #1c3c6b;outline-offset:3px}.ds-cue:active{background:#3d3831}"
+    },
+    {
+      "name": "Close Button",
+      "kind": "button",
+      "refersTo": "close-button",
+      "description": "Reversed outline button inside a blue band; fills with newsprint on hover.",
+      "html": "<div style=\"background:#1c3c6b;padding:1rem\"><button class=\"ds-close\" type=\"button\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M6 6l12 12M18 6L6 18\"/></svg>Cerrar</button></div>",
+      "css": ".ds-close{display:inline-flex;align-items:center;gap:.4rem;padding:.4rem .8rem .3rem;border:1px solid #ebe6d8;background:transparent;color:#ebe6d8;font-family:'League Gothic','Arial Narrow',sans-serif;font-size:1.125rem;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;transition:background .3s,color .3s}.ds-close svg{width:.9em;height:.9em}.ds-close:hover{background:#ebe6d8;color:#1c3c6b}.ds-close:focus-visible{outline:2px solid #ebe6d8;outline-offset:3px}.ds-close:active{background:#c3cbd8;color:#1c3c6b}"
+    },
+    {
+      "name": "Classified Ad",
+      "kind": "card",
+      "refersTo": "classified-ad",
+      "description": "Project entry as a ruled classified with a ring sign; unfolds its detail list.",
+      "html": "<div class=\"ds-ad\"><button class=\"ds-ad-toggle\" type=\"button\" aria-expanded=\"false\"><span><span class=\"ds-ad-title\">Balance</span><span class=\"ds-ad-kind\">Aplicación contable</span></span><span class=\"ds-ad-sign\"></span></button></div>",
+      "css": ".ds-ad{border:1px solid #1a1714;outline:1px solid #1a1714;outline-offset:-5px;background:#e2dfd5;color:#1a1714;transition:background .3s}.ds-ad:hover{background:#e9e7e0}.ds-ad-toggle{display:grid;grid-template-columns:1fr auto;gap:.75rem;width:100%;padding:1rem 1.1rem;border:0;background:none;color:inherit;text-align:left;cursor:pointer}.ds-ad-toggle:focus-visible{outline:2px solid #1c3c6b;outline-offset:3px}.ds-ad-title{display:block;font-family:'League Gothic',sans-serif;font-size:1.625rem;line-height:1;text-transform:uppercase;letter-spacing:.02em}.ds-ad-kind{display:block;margin-top:.3rem;font-family:'Libre Caslon Text',Georgia,serif;font-size:.8125rem;font-style:italic;color:#5c554a}.ds-ad-sign{position:relative;width:1.25rem;height:1.25rem;margin-top:.3rem;border:1px solid #1a1714;border-radius:50%}.ds-ad-sign::before,.ds-ad-sign::after{content:'';position:absolute;left:50%;top:50%;width:.6rem;height:1px;background:currentColor;transform:translate(-50%,-50%);transition:transform .4s cubic-bezier(.16,1,.3,1)}.ds-ad-sign::after{transform:translate(-50%,-50%) rotate(90deg)}.ds-ad-toggle:active .ds-ad-sign::after,.ds-ad-toggle[aria-expanded=true] .ds-ad-sign::after{transform:translate(-50%,-50%) rotate(0)}"
+    },
+    {
+      "name": "Repository Link",
+      "kind": "button",
+      "refersTo": "repo-link",
+      "description": "Ruled GitHub link block that inverts to ink on hover.",
+      "html": "<a class=\"ds-repo\" href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"currentColor\"><circle cx=\"12\" cy=\"12\" r=\"11\"/></svg><span><b>Repositorio</b><span>Código fuente en GitHub</span></span></a>",
+      "css": ".ds-repo{display:flex;align-items:center;gap:1rem;padding:1rem 1.1rem;border:1px solid #1a1714;color:#1a1714;background:#e2dfd5;text-decoration:none;font-family:'Libre Caslon Text',Georgia,serif;transition:background .35s,color .35s}.ds-repo svg{flex:none;width:2.5rem;height:2.5rem}.ds-repo b{display:block;font-family:'League Gothic',sans-serif;font-weight:400;font-size:1.625rem;line-height:1;text-transform:uppercase;letter-spacing:.03em}.ds-repo span span{font-size:.875rem;font-style:italic}.ds-repo:hover{background:#1a1714;color:#e2dfd5}.ds-repo:focus-visible{outline:2px solid #1c3c6b;outline-offset:3px}.ds-repo:active{background:#3d3831;color:#e2dfd5}"
+    },
+    {
+      "name": "Ear",
+      "kind": "custom",
+      "refersTo": "ear",
+      "description": "Ruled masthead ear beside the nameplate.",
+      "html": "<div class=\"ds-ear\"><strong>Medellín</strong>Colombia</div>",
+      "css": ".ds-ear{display:inline-block;max-width:11rem;padding:.5rem .75rem;border:1px solid #1a1714;background:#e2dfd5;color:#1a1714;font-family:'Libre Caslon Text',Georgia,serif;font-size:.8125rem;line-height:1.35;text-align:center}.ds-ear strong{display:block;font-family:'League Gothic',sans-serif;font-weight:400;font-size:1.25rem;letter-spacing:.04em;text-transform:uppercase;line-height:1.1}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Special Edition",
+    "overview": "Every page is a page of a printed newspaper about one person. Headlines, decks, bylines, captions, briefs, classifieds and an opinion column carry his real story. The press itself sets the system: newsprint stock, carbon black ink, and a second plate of Prussian printing blue. No colour exists that a two-plate press could not lay down, and every structural device is something a compositor would recognise: column rules, double rules, ears, a dateline bar, a section bar with page numbers.\n\nThe edition is modernised for the screen, not costumed. The paper is grey-warm newsprint with fibre noise, never a sepia filter over a beige card. Motion is mechanical and print-born: the nameplate inks left to right like a roller pass, rules draw from the centre, headline lines settle into place, photos develop from blue halftone into full colour under the pointer. With reduced motion everything is static and already developed.\n\nIt rejects the personal-site default (avatar hero, skill chips, card grid) and the vintage costume (sepia, beige card, decorative script on everything).",
+    "keyCharacteristics": [
+      "Newsprint ground (#e2dfd5) with SVG fibre noise and a faint vignette; carbon ink (#1a1714) for all text and rules.",
+      "One second plate, press blue (#1c3c6b): halftone photos, drop caps, current section, pull quotes, and one solid blue band per page.",
+      "Three faces with fixed jobs: blackletter for the nameplate and section flags, condensed caps for headlines and labels, Caslon for reading.",
+      "A 12-column broadsheet grid, 1220px page, columns divided by 1px ink rules.",
+      "Square corners everywhere; frames are built from rules, double rules and offset outlines, never from radius or soft shadow."
+    ],
+    "rules": [
+      {
+        "name": "The Two-Plate Rule",
+        "body": "Every colour on the page is newsprint, carbon ink, or press blue. A third hue means a third plate the press does not have.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Band Rule",
+        "body": "Each page carries one solid blue band (index, supplement, quotes table, chronology or song box) with reversed text. The band is the page's spot-colour moment; blue elsewhere is ink on paper, never a fill.",
+        "section": "colors"
+      },
+      {
+        "name": "The Lining Numbers Rule",
+        "body": "Body text uses old-style figures; any figure that is data (page numbers in the index, chronology years, the hours table) switches to lining, and the table to tabular lining.",
+        "section": "typography"
+      },
+      {
+        "name": "The Printed Depth Rule",
+        "body": "A frame is drawn with rules: a 1px border plus a 1px outline offset 3px (boxed panels, portrait), offset -5px (classified ads), or a 3px double border inside a 6px blue outline (index). No other element casts a shadow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep every colour to newsprint, carbon ink (#1a1714) and press blue (#1c3c6b) with their listed tints.",
+      "Do give each page exactly one solid blue band with reversed newsprint (#ebe6d8) text.",
+      "Do set headlines in League Gothic 400 uppercase and reading text in Libre Caslon Text; keep blackletter for the nameplate, section flags, index title, drop caps and colophon name.",
+      "Do separate columns and bands with rules (1px, 3px, 6px double) and frame boxes with border plus offset outline.",
+      "Do print new photos as blue halftone plates that develop to colour under the pointer, with a static developed fallback for reduced motion.",
+      "Do switch data figures to lining (tabular in tables) while body text keeps old-style numerals."
+    ],
+    "donts": [
+      "Don't add rounded rectangles or radius; the only curves are true circles.",
+      "Don't add soft shadows to cards or panels; the slim masthead's shadow is the only one.",
+      "Don't introduce a third hue, a sepia filter, or a cream ground; the paper is grey-warm newsprint (#e2dfd5).",
+      "Don't fall back to avatar heroes, skill chips or card grids; projects are classifieds, skills a directory, numbers a quotes table.",
+      "Don't set blackletter for headlines or running text, or bold League Gothic."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "8e4b7b86b1590a9ccad95aa2f020cec015d0d364b1accde978531297ab5c5702"
+  }
+}

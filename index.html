@@ -3,25 +3,156 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Edición especial: la historia de Andrés Felipe Sánchez Chavarría, ingeniero de software y tubista de Medellín, contada como un periódico.">
+  <meta name="theme-color" content="#e2dfd5">
+  <script>document.documentElement.classList.add("js");try{if(sessionStorage.getItem("prensa"))document.documentElement.classList.add("pressed");}catch(e){}</script>
+  <link rel="preload" href="./fonts/web/unifrakturmaguntia-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./fonts/web/league-gothic-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="./styles/styles.css">
-
   <title>Periódico - Andrés Sánchez</title>
 </head>
-<body>
-  <div class="container">
-    <div class="header">
-      <small>◈ Edición especial ◈</small>
-      <h1>Andrés Sánchez</h1>
-      <small>Mayo 2025</small>
-    </div>
-    <div class="section">
-      <h1 class="title">¿Donde deseas ir?</h1>
-      <p class="buttons-section">
-        <a href="./Informacion_personal.html"><button class="button-54" role="button">Personal</button></a>
-        <a href="./academico.html"><button class="button-54" role="button">Académico</button></a>
-        <a href="./expectativas.html"><button class="button-54" role="button">Expectativas</button></a>
-      </p>
+<body class="press">
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <div class="slimhead" inert>
+    <div class="slimhead__inner">
+      <a class="slimhead__name" href="./index.html">Andrés Sánchez</a>
+      <nav class="sections" aria-label="Secciones (barra fija)">
+        <ul>
+          <li><a href="./index.html" aria-current="page">Portada</a></li>
+          <li><a href="./Informacion_personal.html">Personal</a></li>
+          <li><a href="./academico.html">Académico</a></li>
+          <li><a href="./expectativas.html">Expectativas</a></li>
+        </ul>
+      </nav>
     </div>
   </div>
+
+  <div class="page">
+    <header class="masthead">
+      <div class="masthead__top">
+        <p class="ear"><strong>Medellín</strong>Colombia</p>
+        <h1 class="nameplate"><a href="./index.html">Andrés Sánchez</a></h1>
+        <p class="ear ear--right"><strong>Edición especial</strong>Cuatro páginas</p>
+      </div>
+      <div class="masthead__rule"></div>
+      <p class="dateline">
+        <span>Medellín, diciembre de 2026</span>
+        <span>Ingeniero de software · Tubista</span>
+        <span>Primera edición: mayo de 2025</span>
+      </p>
+      <nav class="sections" aria-label="Secciones">
+        <ul>
+          <li><a href="./index.html" aria-current="page">Portada <small>Pág. 1</small></a></li>
+          <li><a href="./Informacion_personal.html">Personal <small>Pág. 2</small></a></li>
+          <li><a href="./academico.html">Académico <small>Pág. 3</small></a></li>
+          <li><a href="./expectativas.html">Expectativas <small>Pág. 4</small></a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="contenido">
+      <section class="band grid" aria-labelledby="titular">
+        <article class="span-8 lead">
+          <h2 class="headline headline--xl" id="titular">
+            <span class="line" style="--i:0">Del atril al código:</span>
+            <span class="line" style="--i:1">el tubista que automatiza</span>
+            <span class="line" style="--i:2">horas en minutos</span>
+          </h2>
+          <p class="deck">Andrés Felipe Sánchez Chavarría, nacido en Medellín en 2004, toca la tuba desde los 11 años y hoy, como ingeniero de software, construye las aplicaciones que cierran la contabilidad de una firma de asesoría.</p>
+
+          <figure class="photo">
+            <div class="plate ratio-16x9">
+              <img class="plate__color" src="./images/tuba.jpg" alt="Andrés toca la tuba sentado entre otros músicos de una banda, todos con camisas de flores." width="1800" height="1011" fetchpriority="high">
+              <div class="plate__print" aria-hidden="true"><img src="./images/print/tuba.png" alt=""></div>
+            </div>
+            <figcaption><span><b>En concierto.</b> Andrés, con su tuba, en una presentación con la banda.</span><span class="hint">Pase el cursor para ver la foto a color</span></figcaption>
+          </figure>
+
+          <div class="body columns-2">
+            <p class="dropcap">Andrés Felipe Sánchez Chavarría es ingeniero de software. Combina su pasión por la música, el arte y la tecnología, y encuentra en el desarrollo de software una forma de unir creatividad y lógica.</p>
+            <p>Desde febrero de 2026 trabaja como desarrollador en Asesorías Contables y Tributarias Florida Nueva S.A.S., donde creó Balance, una aplicación de escritorio en Python que liquida nómina, prestaciones y seguridad social. Antes hizo sus prácticas en Gaseosas Lux – Postobón S.A., automatizando consultas e informes en SAP.</p>
+            <p>Su otra vida ocurre en un atril: empezó en la Red de Músicas de Medellín a los 11 años y desde entonces no ha soltado la tuba.</p>
+          </div>
+          <a class="jump" href="./Informacion_personal.html">Continúa en la página 2 <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        </article>
+
+        <aside class="span-4 ruled-left" aria-labelledby="indice">
+          <div class="index ink-blue">
+            <h2 class="index__title" id="indice">En esta edición</h2>
+            <p class="index__sub">Pase a cualquier página</p>
+            <ol>
+              <li>
+                <a href="./Informacion_personal.html">
+                  <span class="index__page" aria-hidden="true">2</span>
+                  <span class="index__section">Personal</span>
+                  <span class="index__teaser">Una familia de cinco y una tuba: la historia detrás del ingeniero.</span>
+                </a>
+              </li>
+              <li>
+                <a href="./academico.html">
+                  <span class="index__page" aria-hidden="true">3</span>
+                  <span class="index__section">Académico</span>
+                  <span class="index__teaser">De San Javier a la industria: proyectos, empresas y las horas que ahorró.</span>
+                </a>
+              </li>
+              <li>
+                <a href="./expectativas.html">
+                  <span class="index__page" aria-hidden="true">4</span>
+                  <span class="index__section">Expectativas</span>
+                  <span class="index__teaser">Columna de opinión: lo que espera de los próximos años.</span>
+                </a>
+              </li>
+            </ol>
+          </div>
+
+          <figure class="photo" style="margin-top: 1.5rem">
+            <div class="plate ratio-4x3">
+              <img class="plate__color" src="./images/familia.jpg" alt="Andrés, de traje azul, posa junto a su familia en una celebración." width="1080" height="721" loading="lazy">
+              <div class="plate__print" aria-hidden="true"><img src="./images/print/familia.png" alt="" loading="lazy"></div>
+            </div>
+            <figcaption><span><b>En familia.</b> Andrés, a la derecha, en una celebración familiar.</span></figcaption>
+          </figure>
+
+          <figure class="photo">
+            <a class="plate ratio-16x9" href="./Informacion_personal.html#pasiones">
+              <img class="plate__color" src="./images/orquesta.jpg" alt="La orquesta completa saluda al público desde el escenario de un teatro." width="1800" height="1012" loading="lazy">
+              <span class="plate__print" aria-hidden="true"><img src="./images/print/orquesta.png" alt="" loading="lazy"></span>
+            </a>
+            <figcaption><span><b>Telón final.</b> La orquesta saluda al cierre de un concierto. Más música, con video, en la página 2.</span></figcaption>
+          </figure>
+        </aside>
+      </section>
+
+      <section class="band" aria-labelledby="breves">
+        <h2 class="section-flag" id="breves">Breves</h2>
+        <div class="briefs">
+          <article class="brief">
+            <h3 class="headline headline--m">El cierre contable baja de 10 a 5 horas</h3>
+            <p>Con Balance, su aplicación de escritorio con 130 pruebas, el cierre mensual por empresa pasó de 10 a 5 horas.</p>
+          </article>
+          <article class="brief">
+            <h3 class="headline headline--s">593 materiales, consultados sin manos</h3>
+            <p>En Postobón automatizó con VBA y SAP Scripting la consulta de stock de 593 materiales: de 16 a 4 horas de verificación.</p>
+          </article>
+          <article class="brief">
+            <h3 class="headline headline--s">Cinco años de ingeniería en el Pascual Bravo</h3>
+            <p>Estudió Ingeniería de Software en la I.U. Pascual Bravo; su trabajo de grado automatizó inventarios en SAP para Postobón.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="colophon">
+      <div class="colophon__inner">
+        <span class="colophon__name">Andrés Sánchez</span>
+        <span>Edición especial, impresa en HTML, CSS y JavaScript · <a href="https://github.com/FelipeSaCh" rel="noopener">github.com/FelipeSaCh</a></span>
+        <nav class="pager" aria-label="Pasar página">
+          <a href="./Informacion_personal.html">Pág. 2: Personal <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        </nav>
+      </div>
+    </footer>
+  </div>
+  <script src="./js/scripts.js"></script>
 </body>
 </html>

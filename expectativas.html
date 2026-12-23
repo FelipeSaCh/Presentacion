@@ -3,67 +3,129 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Página 4: la columna de opinión de Andrés Sánchez sobre lo que espera de su carrera como ingeniero de software.">
+  <meta name="theme-color" content="#e2dfd5">
+  <script>document.documentElement.classList.add("js");try{if(sessionStorage.getItem("prensa"))document.documentElement.classList.add("pressed");}catch(e){}</script>
+  <link rel="preload" href="./fonts/web/unifrakturmaguntia-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./fonts/web/league-gothic-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="./styles/styles.css">
-
-  <title>Periódico - Andrés</title>
-  
-
+  <title>Expectativas - Periódico de Andrés Sánchez</title>
 </head>
-<body>
-  <div class="container">
-    <div class="header">
-      <small>◈ Edición especial ◈</small>
-      <h1>Expectativas</h1>
-      <small> Mayo 2025 </small>
+<body class="press">
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <div class="slimhead" inert>
+    <div class="slimhead__inner">
+      <a class="slimhead__name" href="./index.html">Andrés Sánchez</a>
+      <nav class="sections" aria-label="Secciones (barra fija)">
+        <ul>
+          <li><a href="./index.html">Portada</a></li>
+          <li><a href="./Informacion_personal.html">Personal</a></li>
+          <li><a href="./academico.html">Académico</a></li>
+          <li><a href="./expectativas.html" aria-current="page">Expectativas</a></li>
+        </ul>
+      </nav>
     </div>
-
-    <div class="section">
-      <div class="title">Personales</div>
-      <p>“Espero que este proceso de prácticas sea una oportunidad para descubrir mis 
-        fortalezas y áreas de mejora, enfrentándome a retos reales que me permitan crecer 
-        tanto profesional como personalmente. Más allá de adquirir conocimientos técnicos,
-         quiero desarrollar confianza en mis capacidades, aprender a manejar la incertidumbre
-          y fortalecer habilidades como la resiliencia, la proactividad y la gestión del tiempo.
-           Además, deseo construir relaciones profesionales valiosas que me inspiren y apoyen 
-           en mi camino como futuro ingeniero de software.”</p>
-    </div>
-
-    <div class="section flex">
-      <div class="half bordered" id="first-information">
-        <div class="title">A corto plazo</div>
-        <p>“Espero integrarme rápidamente al equipo de desarrollo, comprendiendo 
-            las tecnologías y procesos usados, para aportar soluciones prácticas y 
-            eficientes. Quiero consolidar habilidades técnicas fundamentales y experimentar 
-            con metodologías ágiles, además de adaptarme a las dinámicas profesionales reales, 
-            construyendo una base sólida para mi crecimiento.”</p>
-      </div>
-      <div class="half bordered" id="second-information">
-        <div class="title">A largo plazo</div>
-        <p>“Aspiro a haber desarrollado una visión estratégica del desarrollo 
-          de software, que me permita diseñar y liderar proyectos con impacto real. 
-          Espero haber fortalecido tanto mis habilidades técnicas avanzadas como mi 
-          capacidad para colaborar eficazmente en equipos multidisciplinarios y comunicarme 
-          con diferentes áreas, posicionándome como un profesional confiable y proactivo.”</p>
-
-      </div>
-    </div>
-
-    <div class="section repository-section">
-            <div class="repository-icon">
-                <img src="./images/Instagram Historia Playlist Notificación Iphone (2).svg" alt="">        
-            </div>
-        </div>
-        
-      <div class="section">
-        <a href="./index.html" class="glow-text">Anterior página</a>
-      </div>
-    </div>
-      
-
-
-
-      
-      
   </div>
+
+  <div class="page">
+    <header class="masthead">
+      <div class="masthead__top">
+        <p class="ear"><strong>Página 4</strong>Opinión</p>
+        <p class="nameplate"><a href="./index.html">Andrés Sánchez</a></p>
+        <p class="ear ear--right"><strong>Edición especial</strong>Medellín, Colombia</p>
+      </div>
+      <div class="masthead__rule"></div>
+      <p class="dateline">
+        <span>Medellín, diciembre de 2026</span>
+        <span>Sección Expectativas</span>
+        <span>Primera edición: mayo de 2025</span>
+      </p>
+      <nav class="sections" aria-label="Secciones">
+        <ul>
+          <li><a href="./index.html">Portada <small>Pág. 1</small></a></li>
+          <li><a href="./Informacion_personal.html">Personal <small>Pág. 2</small></a></li>
+          <li><a href="./academico.html">Académico <small>Pág. 3</small></a></li>
+          <li><a href="./expectativas.html" aria-current="page">Expectativas <small>Pág. 4</small></a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="contenido">
+      <section class="band grid" aria-labelledby="columna">
+        <article class="span-8 lead">
+          <p class="section-flag">Opinión</p>
+          <div class="opinion-head">
+            <div class="portrait-mark"><img src="./images/print/retrato.png" alt="Retrato de Andrés." width="460" height="460"></div>
+            <h1 class="headline headline--xl" id="columna">
+              <span class="line" style="--i:0">Lo que espero</span>
+              <span class="line" style="--i:1">de lo que viene</span>
+            </h1>
+            <p class="byline">Columna de <em>Andrés Felipe Sánchez Chavarría</em> · Ingeniero de software</p>
+          </div>
+
+          <div class="body">
+            <p class="dropcap">“Espero que cada etapa de mi carrera sea una oportunidad para descubrir mis fortalezas y áreas de mejora, enfrentándome a retos reales que me permitan crecer tanto profesional como personalmente. Más allá de adquirir conocimientos técnicos, quiero seguir desarrollando confianza en mis capacidades, aprender a manejar la incertidumbre y fortalecer habilidades como la resiliencia, la proactividad y la gestión del tiempo. Además, deseo construir relaciones profesionales valiosas que me inspiren y me apoyen en mi camino como ingeniero de software.”</p>
+          </div>
+
+          <blockquote class="pullquote"><p>“Quiero seguir desarrollando confianza en mis capacidades y aprender a manejar la incertidumbre.”</p></blockquote>
+
+          <div class="grid">
+            <article class="span-6">
+              <h2 class="headline headline--m">A corto plazo</h2>
+              <div class="body">
+                <p>“Espero seguir creciendo dentro del equipo con el que trabajo, profundizando en las tecnologías y procesos que usamos para aportar soluciones prácticas y eficientes. Quiero consolidar habilidades técnicas fundamentales, trabajar con metodologías ágiles y seguir adaptándome a las dinámicas profesionales reales, construyendo una base sólida para mi crecimiento.”</p>
+              </div>
+            </article>
+            <article class="span-6 ruled-left">
+              <h2 class="headline headline--m">A largo plazo</h2>
+              <div class="body">
+                <p>“Aspiro a desarrollar una visión estratégica del desarrollo de software que me permita diseñar y liderar proyectos con impacto real. Espero fortalecer tanto mis habilidades técnicas avanzadas como mi capacidad para colaborar eficazmente en equipos multidisciplinarios y comunicarme con diferentes áreas, posicionándome como un profesional confiable y proactivo.”</p>
+              </div>
+            </article>
+          </div>
+        </article>
+
+        <aside class="span-4 ruled-left" aria-labelledby="cancion">
+          <div class="song ink-blue">
+            <svg class="record" viewBox="0 0 100 100" aria-hidden="true">
+              <circle cx="50" cy="50" r="49" fill="#0f1f38"/>
+              <g fill="none" stroke="#ebe6d8" stroke-opacity=".18" stroke-width=".6">
+                <circle cx="50" cy="50" r="44"/><circle cx="50" cy="50" r="40"/><circle cx="50" cy="50" r="36"/><circle cx="50" cy="50" r="32"/><circle cx="50" cy="50" r="28"/><circle cx="50" cy="50" r="24"/>
+              </g>
+              <path d="M50 6a44 44 0 0 1 38 22" fill="none" stroke="#ebe6d8" stroke-opacity=".35" stroke-width="2"/>
+              <circle cx="50" cy="50" r="16" fill="#ebe6d8"/>
+              <circle cx="50" cy="50" r="12.5" fill="none" stroke="#1c3c6b" stroke-width=".8"/>
+              <circle cx="50" cy="50" r="2.2" fill="#0f1f38"/>
+            </svg>
+            <div>
+                            <h2 class="headline headline--m" id="cancion">Letter To My 13 Year Old Self</h2>
+              <p class="song__artist">Laufey</p>
+              <p class="song__note">La canción de esta edición: una carta a uno mismo más joven, que acompaña esta página.</p>
+            </div>
+          </div>
+
+          <figure class="photo" style="margin-top: 1.5rem">
+            <div class="plate ratio-wide">
+              <img class="plate__color" src="./images/grado-diplomas.jpg" alt="Andrés y cinco compañeros, con toga y birrete, muestran sus diplomas." width="960" height="432" loading="lazy">
+              <div class="plate__print" aria-hidden="true"><img src="./images/print/grado-diplomas.png" alt="" loading="lazy"></div>
+            </div>
+            <figcaption><span><b>Diploma en mano.</b> Una etapa cerrada, otra por empezar.</span></figcaption>
+          </figure>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="colophon">
+      <div class="colophon__inner">
+        <span class="colophon__name">Andrés Sánchez</span>
+        <nav class="pager" aria-label="Pasar página">
+          <a href="./academico.html"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 12H5M11 6l-6 6 6 6"/></svg> Pág. 3: Académico</a>
+          <a href="./index.html">Volver a la portada <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        </nav>
+      </div>
+    </footer>
+  </div>
+  <script src="./js/scripts.js"></script>
 </body>
 </html>

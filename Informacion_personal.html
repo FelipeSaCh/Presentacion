@@ -3,63 +3,151 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Página 2: quién es Andrés Sánchez, su familia y su recorrido como tubista en Medellín.">
+  <meta name="theme-color" content="#e2dfd5">
+  <script>document.documentElement.classList.add("js");try{if(sessionStorage.getItem("prensa"))document.documentElement.classList.add("pressed");}catch(e){}</script>
+  <link rel="preload" href="./fonts/web/unifrakturmaguntia-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./fonts/web/league-gothic-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="./styles/styles.css">
-
-  <title>Periódico - Andrés</title>
-  
-
+  <title>Personal - Periódico de Andrés Sánchez</title>
 </head>
-<body>
-  <div class="container">
-    <div class="header">
-      <small>◈ Edición Especial ◈</small>
-      <h1>Andrés Sánchez</h1>
-      <small> Mayo 2025 </small>
-    </div>
+<body class="press">
+  <a class="skip" href="#contenido">Saltar al contenido</a>
 
-    <div class="section">
-      <div class="title">¿QUIEN ES?</div>
-      <p>Andrés Felipe Sánchez Chavarría, estudiante de Ingeniería de Software, nacido en Medellín en 2004. A sus 21 años, combina su pasión por la música, el arte y la tecnología, encontrando en el desarrollo de software una forma de unir creatividad y lógica.</p>
+  <div class="slimhead" inert>
+    <div class="slimhead__inner">
+      <a class="slimhead__name" href="./index.html">Andrés Sánchez</a>
+      <nav class="sections" aria-label="Secciones (barra fija)">
+        <ul>
+          <li><a href="./index.html">Portada</a></li>
+          <li><a href="./Informacion_personal.html" aria-current="page">Personal</a></li>
+          <li><a href="./academico.html">Académico</a></li>
+          <li><a href="./expectativas.html">Expectativas</a></li>
+        </ul>
+      </nav>
     </div>
+  </div>
 
-    <div class="section flex">
-      <div class="half bordered" id="first-information">
-        <div class="title">Personal</div>
-        <p>Creció en una familia de cinco personas, rodeado de amor, apoyo y valores que marcaron su forma de ver el mundo. Ese entorno cercano le dio la motivación para avanzar con disciplina, empatía y compromiso.</p>
+  <div class="page">
+    <header class="masthead">
+      <div class="masthead__top">
+        <p class="ear"><strong>Página 2</strong>Personal</p>
+        <p class="nameplate"><a href="./index.html">Andrés Sánchez</a></p>
+        <p class="ear ear--right"><strong>Edición especial</strong>Medellín, Colombia</p>
       </div>
-      <div class="half">
-        <img src="./images/1000357302_a767b96dd3c9f3b80d9676e2096e5d8b-13_5_2025, 21_06_53.jpg" alt="Foto familiar">
-      </div>
-    </div>
+      <div class="masthead__rule"></div>
+      <p class="dateline">
+        <span>Medellín, diciembre de 2026</span>
+        <span>Sección Personal</span>
+        <span>Primera edición: mayo de 2025</span>
+      </p>
+      <nav class="sections" aria-label="Secciones">
+        <ul>
+          <li><a href="./index.html">Portada <small>Pág. 1</small></a></li>
+          <li><a href="./Informacion_personal.html" aria-current="page">Personal <small>Pág. 2</small></a></li>
+          <li><a href="./academico.html">Académico <small>Pág. 3</small></a></li>
+          <li><a href="./expectativas.html">Expectativas <small>Pág. 4</small></a></li>
+        </ul>
+      </nav>
+    </header>
 
-    <div class="section flex">
-      <div class="half">
-        <div class="image-column">
-          <img src="./images/1000286319_61a01a2dac3d810f37c1494476b27b44-13_5_2025, 20_51_09.jpg" alt="Orquesta" class="video-trigger">
-          <img src="./images/1000286342_a10a97ac4b61cfc7bff9e5cf3c5f40a0-13_5_2025, 21_22_23.jpg" alt="Tocando la tuba" class="video-trigger">
+    <main id="contenido">
+      <section class="band grid" aria-labelledby="quien">
+        <article class="span-7 lead">
+          <h1 class="headline headline--xl" id="quien">
+            <span class="line" style="--i:0">¿Quién es</span>
+            <span class="line" style="--i:1">Andrés Sánchez?</span>
+          </h1>
+          <p class="deck">Ingeniero de software, tubista y medellinense: el perfil de un joven que encontró en el código una forma de unir creatividad y lógica.</p>
+          <div class="body">
+            <p class="dropcap">Andrés Felipe Sánchez Chavarría, ingeniero de software, nació en Medellín en 2004. Combina su pasión por la música, el arte y la tecnología, y encuentra en el desarrollo de software una forma de unir creatividad y lógica.</p>
+          </div>
+        </article>
+
+        <article class="span-5 ruled-left" aria-labelledby="familia">
+          <figure class="photo">
+            <div class="plate ratio-3x2">
+              <img class="plate__color" src="./images/familia.jpg" alt="Andrés, de traje azul, posa junto a su familia en una celebración." width="1080" height="721">
+              <div class="plate__print" aria-hidden="true"><img src="./images/print/familia.png" alt=""></div>
+            </div>
+            <figcaption><span><b>En familia.</b> Andrés, a la derecha, junto a los suyos.</span></figcaption>
+          </figure>
+          <h2 class="headline headline--m" id="familia">Una familia de cinco</h2>
+          <div class="body">
+            <p>Creció en una familia de cinco personas, rodeado de amor, apoyo y valores que marcaron su forma de ver el mundo. Ese entorno cercano le dio la motivación para avanzar con disciplina, empatía y compromiso.</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="band band--double" aria-labelledby="pasiones">
+        <h2 class="section-flag">Música</h2>
+        <div class="grid">
+          <div class="span-7">
+            <h3 class="headline headline--l" id="pasiones">Sus pasiones poco conocidas: la tuba, su otra lengua</h3>
+            <p class="deck">Lleva más de diez años en atriles de Medellín, de la Red de Músicas a la Banda Sinfónica.</p>
+            <div class="body columns-2">
+              <p class="dropcap">A los 11 años hizo parte de la Red de Músicas de Medellín, donde se destacó como tubista por su dedicación desde los inicios. Desde entonces ha demostrado un profundo amor y curiosidad por el mundo musical, mientras avanzaba con éxito en su formación académica.</p>
+              <p>Ha tenido un amplio recorrido en la música. A los 18 años entró en la Orquesta Sinfónica Juvenil de Medellín, donde continuó su proceso musical. Más adelante, con 20 años, ingresó a la Banda Sinfónica de Medellín, agrupación de la cual aún hace parte. A través de estas experiencias ha demostrado un profundo sentido de compromiso y dedicación hacia cada una de sus pasiones.</p>
+            </div>
+          </div>
+
+          <aside class="span-5 ruled-left" aria-label="Cronología musical">
+            <div class="boxed ink-blue chrono-band">
+              <h4 class="headline headline--s" style="margin-bottom: 0.9rem">Cronología</h4>
+              <ol class="chronology">
+                <li><b>11 <small>años</small></b><span>Ingresa a la Red de Músicas de Medellín como tubista.</span></li>
+                <li><b>18 <small>años</small></b><span>Entra en la Orquesta Sinfónica Juvenil de Medellín.</span></li>
+                <li><b>20 <small>años</small></b><span>Ingresa a la Banda Sinfónica de Medellín.</span></li>
+              </ol>
+            </div>
+          </aside>
         </div>
-      </div>
-        <div class="half bordered" id="second-information">
-          <div class="title">Sus pasiones poco conocidas</div>
-          <p>A los 11 años hizo parte de la Red de Músicas de Medellín, destacándose como tubista por su dedicación desde los inicios. Desde entonces, ha demostrado un profundo amor y curiosidad por el mundo musical, mientras avanzaba con éxito en su formación académica.</p>
-          <p>Ha tenido un amplio recorrido en el mundo de la música. A los 18 años entró en la Orquesta Sinfónica Juvenil de Medellín donde continuo su proceso musicla. Más adelante, ingresó a la Banda Sinfónica de Medellín con 20 años, agrupación de la cual aún hace parte. A través de estas experiencias ha demostrado un profundo sentido de compromiso y dedicación hacia cada una de sus pasiones.</p>
 
+        <div class="grid" style="margin-top: 1.75rem">
+          <figure class="photo span-6">
+            <button class="plate-button video-trigger" type="button" aria-controls="videoContainer" aria-expanded="false">
+              <span class="plate ratio-16x9">
+                <img class="plate__color" src="./images/orquesta.jpg" alt="La orquesta completa, de pie en el escenario de un teatro, saluda al público al final de un concierto." width="1800" height="1012" loading="lazy">
+                <span class="plate__print" aria-hidden="true"><img src="./images/print/orquesta.png" alt="" loading="lazy"></span>
+                <span class="plate__cue"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M7 4.5v15l12.5-7.5z"/></svg>Ver video</span>
+              </span>
+            </button>
+            <figcaption><span><b>Al final del concierto.</b> La orquesta saluda desde el escenario.</span></figcaption>
+          </figure>
+          <figure class="photo span-6">
+            <button class="plate-button video-trigger" type="button" aria-controls="videoContainer" aria-expanded="false">
+              <span class="plate ratio-16x9">
+                <img class="plate__color" src="./images/tuba.jpg" alt="Andrés toca la tuba sentado entre otros músicos de una banda." width="1800" height="1011" loading="lazy">
+                <span class="plate__print" aria-hidden="true"><img src="./images/print/tuba.png" alt="" loading="lazy"></span>
+                <span class="plate__cue"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M7 4.5v15l12.5-7.5z"/></svg>Ver video</span>
+              </span>
+            </button>
+            <figcaption><span><b>Tocando la tuba.</b> Andrés, en plena interpretación.</span></figcaption>
+          </figure>
         </div>
 
-      </div>
-      
-      <!-- CONTENEDOR OCULTO DEL VIDEO -->
-      <div class="video-section hidden" id="videoContainer">
-        <video src="./video/VID_20250514_1636211.mp4" controls></video>
-      </div>
+        <section class="supplement ink-blue" id="videoContainer" hidden aria-labelledby="suplemento">
+          <div class="supplement__head">
+            <div>
+              <h3 class="headline headline--m" id="suplemento">Suplemento en video</h3>
+              <p>Andrés en escena con su tuba.</p>
+            </div>
+            <button class="close-btn" type="button"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg>Cerrar</button>
+          </div>
+          <video src="./video/VID_20250514_1636211.mp4" controls preload="metadata" playsinline></video>
+        </section>
+      </section>
+    </main>
 
-
-      <div class="section">
-        <a href="./index.html" class="glow-text">Anterior página</a>
+    <footer class="colophon">
+      <div class="colophon__inner">
+        <span class="colophon__name">Andrés Sánchez</span>
+        <nav class="pager" aria-label="Pasar página">
+          <a href="./index.html"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 12H5M11 6l-6 6 6 6"/></svg> Pág. 1: Portada</a>
+          <a href="./academico.html">Pág. 3: Académico <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        </nav>
       </div>
-
-      
-      
+    </footer>
   </div>
   <script src="./js/scripts.js"></script>
 </body>
