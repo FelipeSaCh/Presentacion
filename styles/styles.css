@@ -785,6 +785,37 @@ a.plate:focus-visible .plate__print { --reveal: 160%; }
 }
 .ad li + li { margin-top: 0.3rem; }
 .ad li::marker { color: var(--blue); }
+.ad ul:has(+ .ad__links) { padding-bottom: 0.6rem; }
+.ad__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.1rem;
+  margin: 0;
+  padding: 0 1.1rem 1rem;
+}
+.ad__links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-family: var(--f-head);
+  font-size: 1.0625rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-bottom: 1px solid currentColor;
+  transition: color 0.3s, gap 0.4s var(--ease-out);
+}
+.ad__links a svg { width: 0.9em; height: 0.9em; }
+.ad__links a:hover { color: var(--blue); gap: 0.55rem; }
+.archive {
+  margin: 1rem 0 0;
+  padding-top: 0.75rem;
+  border-top: var(--rule);
+  font-size: 0.9375rem;
+  font-style: italic;
+  color: var(--ink-soft);
+}
+.archive a:hover { color: var(--blue); }
 
 /* Cotizaciones del tiempo */
 .quotes { padding: clamp(1.25rem, 3vw, 2rem); }
